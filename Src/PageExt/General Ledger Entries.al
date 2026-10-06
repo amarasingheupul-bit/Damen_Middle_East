@@ -6,6 +6,13 @@ pageextension 50133 "GL Entries Attachment FactBox" extends "General Ledger Entr
         {
             Visible = false;
         }
+        addafter("Global Dimension 2 Code")
+        {
+            field(Employee; Rec.Employee)
+            {
+                ApplicationArea = All;
+            }
+        }
     }
     actions
     {

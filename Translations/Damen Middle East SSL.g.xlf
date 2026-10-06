@@ -4133,6 +4133,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension 4HC Vendor - Field REF SAP ID - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 2806639035 - Field 1498446062 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2825951060">
+          <source>Employee</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension G/L EntryExt - Field Employee - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 713314872 - Field 1498446062 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1806786327">
           <source>Employee</source>
           <note from="Developer" annotates="general" priority="2"></note>

@@ -106,6 +106,13 @@ codeunit 50114 "Dept. Mandatory Enforcement"
             Error(EmployeeMandatorySaleErr);
     end;
 
+    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Gen. Jnl.-Post Line", 'OnBeforeInsertGLEntryBuffer', '', false, false)]
+    local procedure OnBeforeInsertGLEntryBuffer(var TempGLEntryBuf: Record "G/L Entry" temporary; var GenJournalLine: Record "Gen. Journal Line"; var BalanceCheckAmount: Decimal; var BalanceCheckAmount2: Decimal; var BalanceCheckAddCurrAmount: Decimal; var BalanceCheckAddCurrAmount2: Decimal; var NextEntryNo: Integer; var TotalAmount: Decimal; var TotalAddCurrAmount: Decimal; var GLEntry: Record "G/L Entry")
+    begin
+        TempGLEntryBuf.Employee := GenJournalLine.Employee;
+        GLEntry.Employee := GenJournalLine.Employee;
+    end;
+
     var
         DepartmentMandatoryErr: Label 'Department dimension is mandatory for journal lines in this company. Please contact your administrator if this is unexpected.';
         EmployeeMandatoryErr: Label 'Employee dimension is mandatory for journal lines in this company. Please contact your administrator if this is unexpected.';
