@@ -3,6 +3,211 @@
   <file datatype="xml" source-language="en-US" target-language="en-US" original="Damen Middle East SSL">
     <body>
       <group id="body">
+        <trans-unit id="Table 1291362849 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Audit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3889752163 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approver 1 Sent DateTime</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Approver 1 Sent DateTime - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 763399134 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approver 2 Sent DateTime</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Approver 2 Sent DateTime - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3898347910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approver Level 1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Approver Level 1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1985258059 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approver Level 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Approver Level 2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1378240274 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approver 1 to 2 Duration</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Approver1 to Approver2 Duration - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 309762233 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Area Director</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Area Director - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2363328873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Document Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2561250641 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Email Approval Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Email Approval Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2963593091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Incoming PO</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Incoming PO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3048794140 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Invoice No - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2452959191 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Invoice Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1908272084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2675106763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Linked PO No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4098141103 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Linked PO Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3153223445 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pos Pur Inv No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Posted Purch. Inv. No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3629953372 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pos Pur Inv Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Posted Purch. Inv. Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2946352011 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pos Sale Inv No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Posted Sales Inv. No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3533655958 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Posted Sales Inv. Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4176291547 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Officer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Purchase Officer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2444972932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Record Source - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2444972932 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase,Sales Order,Posted Sales Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Record Source - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 507755493 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sale Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Sale Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1475490283 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sale Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Sales Order No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4289912336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Secretary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Sales Secretary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4160783946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sender ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Sender ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4231176471 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sent DateTime</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Sent DateTime - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1632425154 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sent To User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Sent To User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 4027019399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>So Customer Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field SO Customer Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3983617633 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field SO Customer Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3694015283 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>External Doc</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field SO External Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3261140154 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field SO Order Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 2668336219 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field SO Salesperson - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1264238977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Value (Total)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field SO Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1164819488 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status Updated At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Status Updated At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 3119688693 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Vendor Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1291362849 - Field 1527594213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Audit Trail - Field Vendor No. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1865135493 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Bank Match Line</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -878,6 +1083,51 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page 4HC Purchase Invoices API - Control yardNumber - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 3995129569 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Audit List</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3995129569 - Action 577499378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows which sales data exists for the Job No. of the selected row.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Action CheckSalesLink - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3995129569 - Action 577499378 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Sales Link</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Action CheckSalesLink - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3995129569 - Action 2648985245 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deletes ALL audit records in the table.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Action DeleteAllAuditRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3995129569 - Action 2648985245 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete All Audit Records</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Action DeleteAllAuditRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3995129569 - Action 2360123949 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rebuilds audit records for ALL purchase invoices.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Action RebuildAllAuditRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3995129569 - Action 2360123949 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update All Audit Records</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Audit List - Action RebuildAllAuditRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 259093818 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Change Line Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 259093818 - Control 241600246 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Change Line Description - Control NewDescription - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 4202026260 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Charge Item Mapping</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1513,11 +1763,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report 4HC Tax Invoice - NamedType ReportTitleLbl</note>
         </trans-unit>
-        <trans-unit id="Report 1425008638 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Clear FA Aquisition Report</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report Clear FA Aquisition Report - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Report 4238427850 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Clear Posted Purch Invoices</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1572,6 +1817,11 @@
           <source>Entry No. List (optional)</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Delete Realized Gain-Loss Entr - Control EntryNoListField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 587465180 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FA Acquired Processing</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report FA Acquired Processing - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 2739944644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Force Reset FA Acquired Status</source>
@@ -2067,6 +2317,11 @@
           <source>New Text</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Update SalInv Fields Report - Control NewFieldText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 503879606 - Control 2963593091 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3480666215">
+          <source>Specifies the incoming PO from the related sales document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension 4HC Approval Entries - Control Incoming PO - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 4074645880 - Control 3303687997 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3469146285">
           <source>Specifies the footer text for reports generated by this company.</source>
@@ -2988,6 +3243,11 @@
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension JobCardS365 - Control Yard No. - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 1766847106 - Action 3778731255 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2273701615">
+          <source>Fix Sales Manager Names</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension JobListS365 - Action RunFixSalesManager - Property Caption</note>
+        </trans-unit>
         <trans-unit id="PageExtension 1766847106 - Control 356294705 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2273701615">
           <source>Specifies the value of the PO Created field.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -3037,6 +3297,16 @@
           <source>Specifies the Supplier Related to This PO</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension purchase order List - Control Supplier to Services - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3655386121 - Control 3619264205 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
+          <source>Specifies the external PO number of the document that the approval request relates to.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Requests to Approve Ext - Control ExternalPONo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3655386121 - Control 3619264205 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
+          <source>External PO No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Requests to Approve Ext - Control ExternalPONo - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 913985011 - Control 1484925585 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
           <source>Specify the Transport Manager</source>
@@ -4133,6 +4403,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension 4HC Vendor - Field REF SAP ID - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 3939832038 - Field 2963593091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1753259445">
+          <source>Incoming PO</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Approval Entry Ext - Field Incoming PO - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 2806639035 - Field 1498446062 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2825951060">
           <source>Employee</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -4627,6 +4902,11 @@
           <source>Quote Printed</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Qoute Status S365 - EnumValue Quote Printed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 4079531898 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Inv Line Modify</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet PostedInvLineModify - Property Caption</note>
         </trans-unit>
       </group>
     </body>

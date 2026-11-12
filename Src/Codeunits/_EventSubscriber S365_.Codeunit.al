@@ -25,8 +25,11 @@ codeunit 50100 "EventSubscriber S365"
         Jobs.SetRange("Quote Type S365", SalesHeader."Quote Type S365");
         if Page.RunModal(Page::ProjectTemplateS365, Jobs) = Action::LookupOK then begin
             SalesHeader."Job TemplateS365" := Jobs."No.";
-            SalesHeader."Currency Code" := 'USD';
+            //SalesHeader."Currency Code" := sa;
             SalesHeader.Modify();
+
+            Jobs."Currency Code" := SalesHeader."Currency Code";
+            Jobs.Modify();
         end;
     end;
 

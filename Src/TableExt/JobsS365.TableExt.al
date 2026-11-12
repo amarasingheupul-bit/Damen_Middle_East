@@ -185,7 +185,7 @@ tableextension 50105 JobsS365 extends Job
             Caption = 'Service Provider No';
             DataClassification = ToBeClassified;
         }
-        field(50138; "Sales Manager"; Code[20])
+        field(50138; "Sales Manager"; Text[30])
         {
             Caption = 'Sales Manager';
             DataClassification = ToBeClassified;

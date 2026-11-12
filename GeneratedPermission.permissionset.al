@@ -2,7 +2,9 @@ permissionset 50100 GeneratedPermission
 {
     Assignable = true;
     Permissions = tabledata "Charge Item MappingS365" = RIMD,
+    tabledata "Purch. Inv. Line" = RIMD,
         tabledata PackageTypeS365 = RIMD,
+        tabledata "Audit Trail" = RIMD,
         tabledata "Ports Code S365" = RIMD,
         tabledata "Quote Type S365" = RIMD,
         tabledata ResourceJobMatrixS365 = RIMD,
