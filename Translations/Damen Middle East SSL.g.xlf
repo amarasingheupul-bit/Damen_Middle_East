@@ -468,6 +468,86 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Ports Code S365 - Field Type - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1976578458 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Line Desc. Change</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 1207636172 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Applied At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Applied At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 1990895514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Applied (Approved) At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Applied By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 3614444064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Ledger Entries Updated</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Bank Ledger Entries Updated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 3522837063 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cust. Ledger Entries Updated</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Cust. Ledger Entries Updated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 2363328873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Document Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 361737205 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Entries Updated</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field G/L Entries Updated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 1197012350 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field New Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 4100877155 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Old Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Old Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 280799871 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Requested At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Requested At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 79791429 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Requested By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Requested By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1976578458 - Field 1063281706 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Ledger Entries Updated</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Posted Line Desc. Change - Field Vendor Ledger Entries Updated - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1684003500 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Purchase Approval Audit</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -672,6 +752,36 @@
           <source>Employee dimension is mandatory for this company. Please contact your administrator if this is unexpected.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Dept. Mandatory Enforcement - NamedType EmployeeMandatorySaleErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2015655995 - NamedType 4271795982" size-unit="char" translate="yes" xml:space="preserve">
+          <source>There is already a change request pending approval for this line.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Desc Change Mgt - NamedType PendingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2015655995 - NamedType 2724000962" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The new description is the same as the current description.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Desc Change Mgt - NamedType SameDescErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2015655995 - NamedType 3458570292" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This document type is not supported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Desc Change Mgt - NamedType UnsupportedTypeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1540513072 - NamedType 4113985793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No approval workflow for line description changes is enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Desc Change Workflow - NamedType NoWorkflowErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2897540925 - NamedType 4218030817" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Workflow LINEDESC already exists.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Desc Change Workflow Setup - NamedType AlreadyExistsMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2897540925 - NamedType 976028651" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Workflow LINEDESC was created and enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Desc Change Workflow Setup - NamedType CreatedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 933017583 - Method 361191515 - NamedType 2613519981" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item %1 is incompatible with item %2.</source>
@@ -1483,6 +1593,51 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Ports Code List S365 - Control Type - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 1576863783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Line Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 2151322145 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action ApplyApproved - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 803889193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action Approve - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 1478634755 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel Approval Request</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action CancelApproval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 943080793 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates and enables the LINEDESC approval workflow if it does not exist.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action CreateWorkflow - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 943080793 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Approval Workflow</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action CreateWorkflow - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 1013253961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action Delegate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 113888489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action Reject - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1576863783 - Action 1234931829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send Approval Request</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Posted Line Desc. Changes - Action SendApproval - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 2698114 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Project Template List</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1763,6 +1918,26 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report 4HC Tax Invoice - NamedType ReportTitleLbl</note>
         </trans-unit>
+        <trans-unit id="Report 2271730286 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change Posted Invoice Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Change Posted Invoice Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2271730286 - Control 2859892813 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Change Posted Invoice Amount - Control DocNoField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2271730286 - Control 278581894 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Change Posted Invoice Amount - Control DocTypeField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2271730286 - Control 1404856566 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Amount (excl. VAT)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Change Posted Invoice Amount - Control NewAmountField - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Report 4238427850 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Clear Posted Purch Invoices</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -2023,6 +2198,56 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Range UPdate FX Rates Report - Control NewAccount - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Report 4083042345 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reclass FX Difference (Round Off -&gt; FX Gain/Loss)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 4281659906 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Journal Batch Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control BatchField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 612147070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Journal Template Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control TemplateField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 2652483290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount (positive)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control AmountField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 3898725117 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control DescField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 2859892813 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control DocNoField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 2473743223 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit account (From)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control FromAccField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 2151810550 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post Directly (No = only create journal lines)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control PostDirectlyField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 3622531306 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control PostingDateField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4083042345 - Control 1030047460 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Debit account (To)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Reclass FX Diff Round Off - Control ToAccField - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Report 419725449 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Related Entries Lookup (Read-Only)</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -2082,6 +2307,31 @@
           <source>Document No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Remove Restriction And Approve - Control DocNoField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1323918409 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sync Vendor Entry LCY From G/L</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sync Vend. Entry LCY From GL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1323918409 - Control 1018192877 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Leave off to only list the differences. Turn on to update the Initial Entry LCY amount.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sync Vend. Entry LCY From GL - Control ApplyChangesField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1323918409 - Control 1018192877 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Changes (No = dry run)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sync Vend. Entry LCY From GL - Control ApplyChangesField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1323918409 - Control 3491210053 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Updates only the Initial Entry. The application and realized gain/loss entries are NOT changed, so Remaining Amt. (LCY) of the closed invoice will equal the difference afterwards.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sync Vend. Entry LCY From GL - Control IncludeAppliedField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1323918409 - Control 3491210053 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include invoices with active applications</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sync Vend. Entry LCY From GL - Control IncludeAppliedField - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 3842461396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Update Bank Ledger Entry Amount (LCY)</source>
@@ -3043,6 +3293,26 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension 4HC Vendor Card - Control REF SAP ID - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 2950478330 - Control 4121057525 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1882415361">
+          <source>Posted line description change requests that are pending approval.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ApprovalsActivitiesExt - Control DescChangesPending - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2950478330 - Control 4121057525 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1882415361">
+          <source>Desc. Changes to Approve</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ApprovalsActivitiesExt - Control DescChangesPending - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1567162970 - Action 4014639859 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2591587468">
+          <source>View the description change requests for this entry.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension BankLedgEntriesDescExt - Action ViewDescChanges - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1567162970 - Action 4014639859 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2591587468">
+          <source>Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension BankLedgEntriesDescExt - Action ViewDescChanges - Property Caption</note>
+        </trans-unit>
         <trans-unit id="PageExtension 445992062 - Action 2258890862 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
           <source>Open a Resource Allocation Page</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -3057,6 +3327,16 @@
           <source>Fix LCY Amount (Temp)</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Ledger Entries Ext - Action FixLCYAmount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1467278014 - Action 4014639859 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2393537757">
+          <source>View the description change requests for this entry.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Ledger Entries Ext - Action ViewDescChanges - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1467278014 - Action 4014639859 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2393537757">
+          <source>Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Ledger Entries Ext - Action ViewDescChanges - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1273574399 - Action 3069758476 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1887905131">
           <source>View the incoming document attached to this entry.</source>
@@ -3258,6 +3538,36 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostCodesS365 - Control Type S365 - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 2845765031 - Action 4014639859 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2618934728">
+          <source>View the description change requests for this document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostedPurchCrMemoSubformExt - Action ViewDescChanges - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2845765031 - Action 4014639859 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2618934728">
+          <source>Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostedPurchCrMemoSubformExt - Action ViewDescChanges - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 156663145 - Action 4014639859 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2410131092">
+          <source>View the description change requests for this document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostedPurchInvSubformExt - Action ViewDescChanges - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 156663145 - Action 4014639859 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2410131092">
+          <source>Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostedPurchInvSubformExt - Action ViewDescChanges - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3962691677 - Action 4014639859 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1379883806">
+          <source>View the description change requests for this document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostedSalesInvSubformExt - Action ViewDescChanges - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3962691677 - Action 4014639859 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1379883806">
+          <source>Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PostedSalesInvSubformExt - Action ViewDescChanges - Property Caption</note>
+        </trans-unit>
         <trans-unit id="PageExtension 1575284852 - Control 4030203231 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3195034673">
           <source>Specifies the Budget Related to This PO</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -3298,15 +3608,15 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension purchase order List - Control Supplier to Services - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 3655386121 - Control 3619264205 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
-          <source>Specifies the external PO number of the document that the approval request relates to.</source>
+        <trans-unit id="PageExtension 3655386121 - Control 2527740724 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
+          <source>Specifies the incoming PO number of the document that the approval request relates to.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Requests to Approve Ext - Control ExternalPONo - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Requests to Approve Ext - Control IncomingPONo - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 3655386121 - Control 3619264205 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
-          <source>External PO No.</source>
+        <trans-unit id="PageExtension 3655386121 - Control 2527740724 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
+          <source>Incoming PO</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Requests to Approve Ext - Control ExternalPONo - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Requests to Approve Ext - Control IncomingPONo - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 913985011 - Control 1484925585 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
           <source>Specify the Transport Manager</source>
@@ -3652,6 +3962,16 @@
           <source>Amend Quote &amp; Archive_v1</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension SQS365 - Action AmendQuote&amp;Archive S365 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 859926971 - Action 4014639859 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1567633909">
+          <source>View the description change requests for this entry.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension VendLedgEntriesDescExt - Action ViewDescChanges - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 859926971 - Action 4014639859 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1567633909">
+          <source>Description Changes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension VendLedgEntriesDescExt - Action ViewDescChanges - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 4074645880 - Field 3751541021 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3469146285">
           <source>Department Mandatory on Journals</source>
@@ -4408,6 +4728,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension Approval Entry Ext - Field Incoming PO - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 2950478330 - Field 2897715458 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1773855568">
+          <source>Desc. Changes Sent</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ApprovalsActivitiesExt - Field Desc. Changes Sent - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2950478330 - Field 1688104882 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1773855568">
+          <source>Desc. Changes to Approve</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ApprovalsActivitiesExt - Field Desc. Changes to Approve - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 2806639035 - Field 1498446062 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2825951060">
           <source>Employee</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -4887,6 +5217,61 @@
           <source>Origin</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Post Code Type S365 - EnumValue Origin - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 1815808370 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Account Ledger Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Bank Account Ledger Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 310970143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Ledger Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Customer Ledger Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 2825951060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue G/L Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 4042331808 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Credit Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Purchase Credit Memo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 2437096118 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Purchase Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 1708100201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Credit Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Sales Credit Memo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 4034894651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Sales Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3449605594 - EnumValue 406314583 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Ledger Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Doc. Type - EnumValue Vendor Ledger Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 762135544 - EnumValue 508884519 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Applied</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Status - EnumValue Applied - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 762135544 - EnumValue 4259830144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Status - EnumValue Open - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 762135544 - EnumValue 1487485508 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending Approval</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Posted Line Desc. Status - EnumValue Pending Approval - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3913046063 - EnumValue 4259830144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open</source>

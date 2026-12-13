@@ -554,6 +554,14 @@ page 50125 " Update Entries From Excel"
                                             this.SINVLINE."Document No." := this.ExcelData."Value 3";
                                             this.SINVLINE.Insert();
                                         end;
+                                        if this.ExcelData.UpdateField = 'Amount' then begin
+
+                                            this.SINVLINE.Amount := this.ExcelData."Value 2";
+
+
+                                            this.SINVLINE.Modify(true);
+
+                                        end;
 
                                     until this.SINVLINE.Next() = 0;
                             end;

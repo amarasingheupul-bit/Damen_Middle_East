@@ -4,7 +4,8 @@ permissionset 50101 "PostedInvLineModify"
     Caption = 'Posted Inv Line Modify';
 
     Permissions =
-        tabledata "Purch. Inv. Line" = RM,
-        tabledata "Sales Invoice Line" = RM,
-        codeunit "Posted Inv Line Mgt" = X;
+        tabledata "Posted Line Desc. Change" = RIMD,
+        codeunit "Desc Change Mgt" = X,
+        codeunit "Desc Change Workflow" = X,
+    page "Posted Line Desc. Changes" = X;
 }

@@ -2,11 +2,11 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "UAT",
+            "name": "DEV3",
             "request": "launch",
             "type": "al",
             "environmentType": "Sandbox",
-            "environmentName": "UAT",
+            "environmentName": "DEV3",
             "startupObjectId": 89,
             "startupObjectType": "Page",
             "breakOnError": "All",
